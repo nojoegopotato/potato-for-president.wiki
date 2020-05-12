@@ -1,0 +1,1 @@
+No joe!  A potato has a better personality, and a better chance to win.  We can trust a potato not to be treasonous. 
